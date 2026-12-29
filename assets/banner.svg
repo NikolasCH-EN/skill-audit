@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <rect width="1200" height="320" rx="24" fill="#0d1117"/>
+  <rect x="48" y="48" width="1104" height="224" rx="16" fill="#161b22" stroke="#30363d"/>
+  <circle cx="96" cy="88" r="10" fill="#f85149"/>
+  <circle cx="128" cy="88" r="10" fill="#d29922"/>
+  <circle cx="160" cy="88" r="10" fill="#3fb950"/>
+  <text x="96" y="150" font-family="ui-monospace,Menlo,monospace" font-size="34" fill="#e6edf3" font-weight="bold">$ skill-audit ./my-skill</text>
+  <text x="96" y="198" font-family="ui-monospace,Menlo,monospace" font-size="24" fill="#f85149">[ERROR] privacy      email leaked in references/notes.md</text>
+  <text x="96" y="234" font-family="ui-monospace,Menlo,monospace" font-size="24" fill="#d29922">[WARN ] description  no trigger phrasing — it will never fire</text>
+  <text x="96" y="270" font-family="ui-monospace,Menlo,monospace" font-size="24" fill="#3fb950">Score: 70/100 — fix errors before publishing</text>
+  <text x="1152" y="88" text-anchor="end" font-family="ui-monospace,Menlo,monospace" font-size="22" fill="#58a6ff">skill-audit</text>
+</svg>
