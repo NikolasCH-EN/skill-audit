@@ -1,7 +1,7 @@
 ---
 name: skill-audit
 description: Audit an Agent Skill package before publishing or installing it. Use when the user wants to check, review, lint, or quality-test a SKILL.md skill — trigger description, version, license, package structure, persona-template smell, leaked personal data, and name collisions with other skills.
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Skill Audit

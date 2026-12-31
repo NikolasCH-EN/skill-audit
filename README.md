@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
-  <img src="https://img.shields.io/badge/version-1.0.0-green" alt="version 1.0.0">
+  <img src="https://img.shields.io/badge/version-1.1.0-green" alt="version 1.1.0">
   <img src="https://img.shields.io/badge/python-stdlib%20only-yellow" alt="Python stdlib only">
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%7C%20Codex%20%7C%20Cursor-purple" alt="works with Claude Code, Codex, Cursor">
 </p>
@@ -166,12 +166,27 @@ Descriptions over ~1024 characters get truncated or diluted in matching. Front-l
 
 ---
 
+## New in 1.1.0
+
+```bash
+python3 scripts/audit_skill.py path/to/skill --fix
+python3 scripts/audit_skill.py path/to/skill --registry
+python3 scripts/audit_skill.py path/to/skill --stale-check path/to/upstream
+python3 scripts/audit_skill.py path/to/skill --trigger-sim "audit my skill" --trigger-sim "check this SKILL.md"
+```
+
+`--fix` applies only mechanical fixes (version stub, MIT LICENSE) and
+reports folder renames instead of doing them silently. `--registry`
+is a best-effort GitHub search for duplicates and says so when the
+lookup is unavailable. `--trigger-sim` scores sample user phrasings
+against the description's vocabulary.
+
 ## Roadmap
 
-- [ ] Registry lookup: check name availability and duplicate listings before publishing
-- [ ] Description trigger simulator: score a description against sample user phrasings
-- [ ] Stale-copy detector: compare an installed skill against its upstream version
-- [ ] `--fix` mode for the mechanical issues (add version stub, LICENSE, folder rename)
+- [x] Registry lookup: check name availability and duplicate listings before publishing
+- [x] Description trigger simulator: score a description against sample user phrasings
+- [x] Stale-copy detector: compare an installed skill against its upstream version
+- [x] `--fix` mode for the mechanical issues (add version stub, LICENSE, folder rename)
 
 ## Contributing
 
